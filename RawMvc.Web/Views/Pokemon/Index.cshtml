@@ -1,0 +1,25 @@
+@model IEnumerable<RawMvc.Core.Models.Pokemon>
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>POKEMONS!!</title>
+</head>
+<body>
+<div>
+    <h2>First Gen Pokemons</h2>
+    <ul>
+        @foreach (var item in Model)
+        {
+            <li>item.Id</li>
+            <li>item.Name</li>
+        }
+    </ul>
+</div>
+</body>
+</html>
