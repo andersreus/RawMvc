@@ -485,9 +485,13 @@ $RECYCLE.BIN/
 # Project-specific
 # JetBrains Rider: module file (shared .idea settings are committed on purpose)
 riderModule.iml
-.idea/.idea.RawMvc/.idea/dataSources.xml
+
 # Local-only settings (secrets live in User Secrets)
 appsettings.Local.json
+
 # Claude Code (personal)
 CLAUDE.md
 .claude/settings.local.json
+
+# JetBrains Rider: data source config (contains DB credentials)
+.idea/.idea.RawMvc/.idea/dataSources.xml
