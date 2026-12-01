@@ -22,6 +22,7 @@ public class PokeRepository : IPokeRepository
     public async Task DeletePokemon(Pokemon pokemon)
     {
         _dbContext.Remove(pokemon);
+        await _dbContext.SaveChangesAsync();
     }
 
     public async Task<Pokemon> GetPokemon(int id)
